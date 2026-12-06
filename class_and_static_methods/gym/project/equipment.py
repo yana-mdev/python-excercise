@@ -1,4 +1,4 @@
-from project.id_mixin import IDMixin
+from project3.id_mixin import IDMixin
 
 
 class Equipment(IDMixin):

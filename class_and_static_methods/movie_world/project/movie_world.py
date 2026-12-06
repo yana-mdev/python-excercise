@@ -1,5 +1,5 @@
-from project.customer import Customer
-from project.dvd import DVD
+from project3.customer import Customer
+from project3.dvd import DVD
 
 
 class MovieWorld:

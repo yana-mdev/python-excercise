@@ -1,5 +1,5 @@
-from project.animals.animal import Bird
-from project.food import Food, Meat, Vegetable, Fruit, Seed
+from project3.animals.animal import Bird
+from project3.food import Food, Meat, Vegetable, Fruit, Seed
 
 
 class Owl(Bird):

@@ -1,4 +1,4 @@
-from project.person import Person
+from project3.person import Person
 
 
 class Child(Person):

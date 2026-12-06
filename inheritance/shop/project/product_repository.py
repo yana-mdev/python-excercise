@@ -1,4 +1,4 @@
-from project.product import Product
+from project3.product import Product
 
 
 class ProductRepository:

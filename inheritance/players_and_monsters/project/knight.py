@@ -1,4 +1,4 @@
-from project.hero import Hero
+from project3.hero import Hero
 
 
 class Knight(Hero):

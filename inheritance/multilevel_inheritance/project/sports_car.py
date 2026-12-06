@@ -1,4 +1,4 @@
-from project.car import Car
+from project3.car import Car
 
 
 class SportsCar(Car):

@@ -1,6 +1,6 @@
 from unittest import TestCase, main
 
-from project.hero import Hero
+from project3.hero import Hero
 
 
 class HeroTests(TestCase):

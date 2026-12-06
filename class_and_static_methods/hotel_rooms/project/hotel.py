@@ -1,4 +1,4 @@
-from project.room import Room
+from project3.room import Room
 
 
 class Hotel:

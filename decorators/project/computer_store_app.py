@@ -1,7 +1,7 @@
 
-from project.computer_types.computer import Computer
-from project.computer_types.desktop_computer import DesktopComputer
-from project.computer_types.laptop import Laptop
+from project3.computer_types.computer import Computer
+from project3.computer_types.desktop_computer import DesktopComputer
+from project3.computer_types.laptop import Laptop
 
 
 class ComputerStoreApp:

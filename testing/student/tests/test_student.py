@@ -1,6 +1,6 @@
 from unittest import TestCase, main
 
-from project.student import Student
+from project3.student import Student
 
 
 class StudentTests(TestCase):

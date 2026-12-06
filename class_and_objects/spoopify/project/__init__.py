@@ -1,6 +1,6 @@
-from project.album import Album
-from project.band import Band
-from project.song import Song
+from project3.album import Album
+from project3.band import Band
+from project3.song import Song
 
 song = Song("Running in the 90s", 3.45, False)
 

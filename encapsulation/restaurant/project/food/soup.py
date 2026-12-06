@@ -1,4 +1,4 @@
-from project.food.starter import Starter
+from project3.food.starter import Starter
 
 
 class Soup(Starter):

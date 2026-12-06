@@ -1,6 +1,6 @@
-from project.category import Category
-from project.document import Document
-from project.topic import Topic
+from project3.category import Category
+from project3.document import Document
+from project3.topic import Topic
 
 
 class Storage:

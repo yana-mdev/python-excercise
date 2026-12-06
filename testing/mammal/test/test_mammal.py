@@ -1,6 +1,6 @@
 from unittest import TestCase, main
 
-from project.mammal import Mammal
+from project3.mammal import Mammal
 
 
 class MammalTests(TestCase):

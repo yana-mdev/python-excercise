@@ -1,4 +1,4 @@
-from project.dvd import DVD
+from project3.dvd import DVD
 
 
 class Customer:

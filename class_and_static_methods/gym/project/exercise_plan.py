@@ -1,4 +1,4 @@
-from project.id_mixin import IDMixin
+from project3.id_mixin import IDMixin
 
 class ExercisePlan(IDMixin):
     def __init__(self, trainer_id, equipment_id, duration):

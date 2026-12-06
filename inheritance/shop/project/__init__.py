@@ -1,6 +1,6 @@
-from project.drink import Drink
-from project.food import Food
-from project.product_repository import ProductRepository
+from project3.drink import Drink
+from project3.food import Food
+from project3.product_repository import ProductRepository
 
 food = Food("apple")
 

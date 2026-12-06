@@ -1,5 +1,5 @@
-from project.dough import Dough
-from project.topping import Topping
+from project3.dough import Dough
+from project3.topping import Topping
 
 
 class Pizza:

@@ -1,5 +1,5 @@
-from project.person import Person
-from project.employee import Employee
+from project3.person import Person
+from project3.employee import Employee
 
 
 class Teacher(Person, Employee):

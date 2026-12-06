@@ -1,4 +1,4 @@
-from project.worker import Worker
+from project3.worker import Worker
 
 
 class Caretaker(Worker):

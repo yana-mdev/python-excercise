@@ -1,8 +1,8 @@
-from project.customer import Customer
-from project.equipment import Equipment
-from project.exercise_plan import ExercisePlan
-from project.subscription import Subscription
-from project.trainer import Trainer
+from project3.customer import Customer
+from project3.equipment import Equipment
+from project3.exercise_plan import ExercisePlan
+from project3.subscription import Subscription
+from project3.trainer import Trainer
 
 
 class Gym:

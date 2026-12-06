@@ -1,4 +1,4 @@
-from project.wizard import Wizard
+from project3.wizard import Wizard
 
 class DarkWizard(Wizard):
     pass

@@ -1,5 +1,5 @@
-from project.album import Album
-from project.song import Song
+from project3.album import Album
+from project3.song import Song
 
 class Band:
     def __init__(self, name):

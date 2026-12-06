@@ -1,4 +1,4 @@
-from project.shape import Shape
+from project3.shape import Shape
 
 
 class Rectangle(Shape):

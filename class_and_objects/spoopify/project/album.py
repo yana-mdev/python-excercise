@@ -1,4 +1,4 @@
-from project.song import Song
+from project3.song import Song
 
 class Album:
     def __init__(self, name, *songs: Song):

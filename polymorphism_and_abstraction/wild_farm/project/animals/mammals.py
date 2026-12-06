@@ -1,5 +1,5 @@
-from project.animals.animal import Mammal
-from project.food import Food, Meat, Vegetable, Fruit
+from project3.animals.animal import Mammal
+from project3.food import Food, Meat, Vegetable, Fruit
 
 
 class Mouse(Mammal):

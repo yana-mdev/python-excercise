@@ -1,5 +1,5 @@
-from project.equipment import Equipment
-from project.id_mixin import IDMixin
+from project3.equipment import Equipment
+from project3.id_mixin import IDMixin
 
 
 class Customer(IDMixin):

@@ -1,5 +1,5 @@
-from project import player
-from project.player import Player
+from project3 import player
+from project3.player import Player
 
 
 class Guild:

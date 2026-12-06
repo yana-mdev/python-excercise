@@ -1,5 +1,5 @@
 
-from project.computer_types.computer import Computer
+from project3.computer_types.computer import Computer
 
 
 class Laptop(Computer):

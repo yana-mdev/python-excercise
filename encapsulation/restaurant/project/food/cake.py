@@ -1,4 +1,4 @@
-from project.food.dessert import Dessert
+from project3.food.dessert import Dessert
 
 
 class Cake(Dessert):

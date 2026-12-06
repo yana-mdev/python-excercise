@@ -1,4 +1,4 @@
-from project.formula_teams.formula_team import FormulaTeam
+from project3.formula_teams.formula_team import FormulaTeam
 
 
 class RedBullTeam(FormulaTeam):

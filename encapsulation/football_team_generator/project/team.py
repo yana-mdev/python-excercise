@@ -1,4 +1,4 @@
-from project.player import Player
+from project3.player import Player
 
 
 class Team:

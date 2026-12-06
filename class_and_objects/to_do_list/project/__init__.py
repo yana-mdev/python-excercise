@@ -1,5 +1,5 @@
-from project.section import Section
-from project.task import Task
+from project3.section import Section
+from project3.task import Task
 
 task = Task("Make bed", "27/05/2020")
 

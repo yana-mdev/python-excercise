@@ -1,5 +1,5 @@
-from project.animal import Animal
-from project.worker import Worker
+from project3.animal import Animal
+from project3.worker import Worker
 
 
 class Zoo:
